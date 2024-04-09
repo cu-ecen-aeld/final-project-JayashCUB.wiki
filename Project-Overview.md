@@ -1,6 +1,5 @@
 # Project Overview
-
-**Overview:**  
+ 
 The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor, and periodic data storage onto an SD card.
 
 The system comprises two primary components:
@@ -19,20 +18,32 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 
 ## Target Build System
 
-**Build System:**  
 The project will leverage the Buildroot build system for its development. 
 
 ## Hardware Platform
 
 **Hardware Platform:**  
-TBD: Mention the hardware platform you plan to use. Include additional detail about how you plan to support it with your build platform, including links to relevant documentation if not in the list of currently Supported Hardware.
 
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+The project involves utilizing two Raspberry Pi boards for distinct purposes. The Raspberry Pi 3b+ serves as the server, while the Raspberry Pi 4 functions as the client. Leveraging its support for buildroot and socket programming, the Raspberry Pi 4 facilitates seamless communication and interface with hardware peripherals.
+
+Hardware Components:
+
+Camera: Logitech C270
+Ultrasonic Sensor: HC-SR04
+SD Card
+LED/Buzzer
+
+The Raspberry Pi 4, equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, it interfaces with the HC-SR04 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities.
+
+With its robust capabilities, including buildroot support and socket programming, the Raspberry Pi 4 effectively handles client-side operations. It communicates with the server, processes incoming data packets, and triggers alerts using LEDs or buzzers as per detected scenarios.
 
 ## Open Source Projects Used
 
 **Open Source Projects:**  
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+https://github.com/opencv/opencv
+V4L2
+Buildroot
+Will update as per usage.
 
 ## Previously Discussed Content
 
