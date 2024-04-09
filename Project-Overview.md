@@ -1,5 +1,5 @@
 # Project Overview
- 
+
 The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor, and periodic data storage onto an SD card.
 
 The system comprises two primary components:
@@ -26,12 +26,11 @@ The project will leverage the Buildroot build system for its development.
 
 The project involves utilizing two Raspberry Pi boards for distinct purposes. The Raspberry Pi 3b+ serves as the server, while the Raspberry Pi 4 functions as the client. Leveraging its support for buildroot and socket programming, the Raspberry Pi 4 facilitates seamless communication and interface with hardware peripherals.
 
-Hardware Components:
-
-Camera: Logitech C270
-Ultrasonic Sensor: HC-SR04
-SD Card
-LED/Buzzer
+**Hardware Components:**
+- Camera: Logitech C270
+- Ultrasonic Sensor: HC-SR04
+- SD Card
+- LED/Buzzer
 
 The Raspberry Pi 4, equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, it interfaces with the HC-SR04 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities.
 
@@ -40,20 +39,27 @@ With its robust capabilities, including buildroot support and socket programming
 ## Open Source Projects Used
 
 **Open Source Projects:**  
-https://github.com/opencv/opencv
-V4L2
-Buildroot
+- [OpenCV](https://github.com/opencv/opencv)
+- V4L2
+- Buildroot
+
 Will update as per usage.
 
 ## Previously Discussed Content
  
-Sockets 
-Buildroot : https://github.com/cu-ecen-aeld/buildroot-assignments-base
+- Sockets 
+- [Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base)
+
 This section will be updated as we start making progress in the project.
 
 ## New Content
 
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+- Customizing Buildroot images for Raspberry Pi.
+- Camera drivers
+- Image processing
+- SD card writeback
+- I2C driver
+- Integrating Buzzer alarm/LED
 
 ## Shared Material
 
