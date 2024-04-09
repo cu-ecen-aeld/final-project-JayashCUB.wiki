@@ -12,6 +12,20 @@ On the client side, received data packets are processed to extract relevant info
 
 Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety, and enable post-drive analysis through data logging functionalities.
 
+## Motivation
+
+The motivation behind this project stems from the growing need for advanced driver assistance systems (ADAS) in modern vehicles. With an increasing number of vehicles on the road and a rise in road accidents, there is a pressing need for technologies that can enhance driver safety and convenience. By developing a comprehensive driving assistance system, we aim to contribute to reducing accidents and making roads safer for everyone.
+
+## Goal
+
+The primary goal of this project is to develop a robust and reliable driving assistance system that provides real-time alerts and assistance to drivers. Specifically, our goals include:
+1. Implementing lane-keeping assistance to prevent lane departure and reduce the risk of accidents caused by driver distraction or drowsiness.
+2. Developing parking assistance using an ultrasonic sensor to assist drivers in maneuvering into parking spaces safely and accurately.
+3. Enabling data logging onto an SD card for post-drive analysis and monitoring of driving behavior and patterns.
+4. Integrating client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices.
+
+By achieving these goals, we aim to create a driving assistance system that enhances driver safety, reduces accidents, and improves overall road traffic management.
+
 ## Block Diagram
 
 ![Block Diagram](https://github.com/cu-ecen-aeld/final-project-JayashCUB/blob/master/imgs/AESD_final_proj_block_diagram_image.png)
