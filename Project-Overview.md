@@ -46,13 +46,13 @@ Buildroot
 Will update as per usage.
 
 ## Previously Discussed Content
-
-**Previously Discussed Content:**  
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
+ 
+Sockets 
+Buildroot : https://github.com/cu-ecen-aeld/buildroot-assignments-base
+This section will be updated as we start making progress in the project.
 
 ## New Content
 
-**New Content:**  
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 ## Shared Material
@@ -61,8 +61,7 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
 
 ## Source Code Organization
-
-**Source Code Organization:**  
+ 
 TBD: Modify the content below:
 
 - Buildroot or Yocto Repository will be hosted at [TBD]
@@ -91,5 +90,4 @@ The project is done in a group of 3:
 
 ## Schedule Page
 
-**Schedule:**  
 Project Schedule [Link](https://github.com/users/JayashCUB/projects/1/views/1)
