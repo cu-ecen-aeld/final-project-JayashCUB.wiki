@@ -4,14 +4,18 @@
 The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor, and periodic data storage onto an SD card.
 
 The system comprises two primary components:
-Server (Data Capture and Processing)
-Client (Notification and Data Handling)
+- Server (Data Capture and Processing)
+- Client (Notification and Data Handling)
 
 The server component is responsible for capturing image frames and ultrasonic sensor data from the vehicle. It processes this information to monitor lane markers and detect relevant sensor data, such as proximity to obstacles during parking maneuvers. The server is programmed to send data packets at crucial intervals, such as when the vehicle deviates from the lane or when the ultrasonic sensor detects an obstacle.
 
 On the client side, received data packets are processed to extract relevant information. Depending on the detected scenario, such as lane departure or obstacle proximity, the client triggers alerts using indicators like buzzers or LEDs to prompt the driver to take immediate action. Additionally, the client component facilitates the storage of received data onto an SD card for further analysis and logging.
 
 Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety, and enable post-drive analysis through data logging functionalities.
+
+## Block Diagram
+
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-JayashCUB/blob/master/imgs/AESD_final_proj_block_diagram_image.png)
 
 ## Target Build System
 
@@ -55,20 +59,12 @@ TBD: Modify the content below:
 - We request X additional repositories for application Y and Z.
 
 # Group Overview
-The project is done in group of 3:
+The project is done in a group of 3:
 
 **Team project members:**  
-Sai Charan Mandadi - (sama7963@colorado.edu)
-Embedded Firmware Engineer
-Tasks: TBD
-
-Aneesh Gurram - (angu1298@colorado.edu)
-Embedded Firmware Engineer
-Tasks: TBD
-
-Jayash Arun Raulkar - (jara6793@colorado.edu)
-Embedded Firmware Engineer
-Tasks: TBD
+- Sai Charan Mandadi - (sama7963@colorado.edu) Embedded Firmware Engineer Tasks: TBD
+- Aneesh Gurram - (angu1298@colorado.edu) Embedded Firmware Engineer Tasks: TBD
+- Jayash Arun Raulkar - (jara6793@colorado.edu) Embedded Firmware Engineer Tasks: TBD
 
 ## Schedule Page
 
