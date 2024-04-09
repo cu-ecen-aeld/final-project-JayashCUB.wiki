@@ -59,12 +59,24 @@ TBD: Modify the content below:
 - We request X additional repositories for application Y and Z.
 
 # Group Overview
+
 The project is done in a group of 3:
 
-**Team project members:**  
-- Sai Charan Mandadi - (sama7963@colorado.edu) Embedded Firmware Engineer Tasks: TBD
-- Aneesh Gurram - (angu1298@colorado.edu) Embedded Firmware Engineer Tasks: TBD
-- Jayash Arun Raulkar - (jara6793@colorado.edu) Embedded Firmware Engineer Tasks: TBD
+**Team project members:**
+- Sai Charan Mandadi  
+  - Email: sama7963@colorado.edu  
+  - Role: Embedded Firmware Engineer  
+  - Tasks: TBD
+
+- Aneesh Gurram  
+  - Email: angu1298@colorado.edu  
+  - Role: Embedded Firmware Engineer  
+  - Tasks: TBD
+
+- Jayash Arun Raulkar  
+  - Email: jara6793@colorado.edu  
+  - Role: Embedded Firmware Engineer  
+  - Tasks: TBD
 
 ## Schedule Page
 
