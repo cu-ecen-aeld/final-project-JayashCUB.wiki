@@ -76,9 +76,7 @@ This section will be updated as we start making progress in the project.
 - Integrating Buzzer alarm/LED
 
 ## Shared Material
-
-**Shared Material:**  
-TBD: Detail any portion of the project leveraged from other coursework or using components from previous semesters by yourself or others.
+N/A
 
 ## Source Code Organization
  
