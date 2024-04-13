@@ -94,17 +94,17 @@ The project is done in a group of 3:
 - Sai Charan Mandadi  
   - Email: sama7963@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: TBD
+  - Tasks: V4L2 camera driver
 
 - Aneesh Gurram  
   - Email: angu1298@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: TBD
+  - Tasks: Sockets
 
 - Jayash Arun Raulkar  
   - Email: jara6793@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: TBD
+  - Tasks: Buildroot
 
 ## Schedule Page
 
