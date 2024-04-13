@@ -82,9 +82,9 @@ N/A
  
 TBD: Modify the content below:
 
-- Buildroot or Yocto Repository will be hosted at [TBD]
-- ApplicationX code will be hosted in a repository at [TBD]
-- We request X additional repositories for application Y and Z.
+- Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-JayashCUB
+- Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-aneesh1298
+- V4L2 code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-charan1811
 
 # Group Overview
 
