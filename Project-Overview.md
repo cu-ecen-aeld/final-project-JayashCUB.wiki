@@ -1,16 +1,16 @@
 # Project Overview
 
-The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor, and periodic data storage onto an SD card.
+The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor.
 
 The system comprises two primary components:
 - Server (Data Capture and Processing)
 - Client (Notification and Data Handling)
 
-The server component is responsible for capturing image frames and ultrasonic sensor data from the vehicle. It processes this information to monitor lane markers and detect relevant sensor data, such as proximity to obstacles during parking maneuvers. The server is programmed to send data packets at crucial intervals, such as when the vehicle deviates from the lane or when the ultrasonic sensor detects an obstacle.
+The server component is designed to capture image frames from a V4L2 (Video for Linux 2) image capture device and transmit them over a TCP/IP network using socket communication. 
 
-On the client side, received data packets are processed to extract relevant information. Depending on the detected scenario, such as lane departure or obstacle proximity, the client triggers alerts using indicators like buzzers or LEDs to prompt the driver to take immediate action. Additionally, the client component facilitates the storage of received data onto an SD card for further analysis and logging.
+On the client side, received data packets are processed to extract lane information and monitor lane markers using opencv. Depending on the detected scenario, such as lane departure from server during forward movement and obstacle proximity from ultrasonic sensor configured during reverse movement in the client side, the client triggers alerts using indicators like buzzer to prompt the driver to take immediate action. Backward or forward movement can be detected based on the input from CLI in the client side.
 
-Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety, and enable post-drive analysis through data logging functionalities.
+Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety in both the forward and the backward direction.
 
 ## Motivation
 
@@ -20,9 +20,8 @@ The motivation behind this project stems from the growing need for advanced driv
 
 The primary goal of this project is to develop a robust and reliable driving assistance system that provides real-time alerts and assistance to drivers. Specifically, our goals include:
 1. Implementing lane-keeping assistance to prevent lane departure and reduce the risk of accidents caused by driver distraction or drowsiness.
-2. Developing parking assistance using an ultrasonic sensor to assist drivers in maneuvering into parking spaces safely and accurately.
-3. Enabling data logging onto an SD card for post-drive analysis and monitoring of driving behavior and patterns.
-4. Integrating client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices.
+2. Developing parking assistance using an ultrasonic sensor to assist drivers in maneuvering into parking spaces safely and accurately during backward movement.
+3. Integrating client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices.
 
 By achieving these goals, we aim to create a driving assistance system that enhances driver safety, reduces accidents, and improves overall road traffic management.
 
@@ -42,13 +41,11 @@ The project involves utilizing two Raspberry Pi boards for distinct purposes. Th
 
 **Hardware Components:**
 - Camera: Logitech C270
-- Ultrasonic Sensor: HC-SR04
-- SD Card
+- Ultrasonic Sensor: RCWL 1601
 - LED/Buzzer
 
-The Raspberry Pi 4, equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, it interfaces with the HC-SR04 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities.
+The Server side Raspberry Pi , equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, client side Raspberry Pi it interfaces with the RCWL 1601 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities in reverse direction.
 
-With its robust capabilities, including buildroot support and socket programming, the Raspberry Pi 4 effectively handles client-side operations. It communicates with the server, processes incoming data packets, and triggers alerts using LEDs or buzzers as per detected scenarios.
 
 ## Open Source Projects Used
 
@@ -71,7 +68,6 @@ This section will be updated as we start making progress in the project.
 - Customizing Buildroot images for Raspberry Pi.
 - Camera drivers
 - Image processing
-- SD card writeback
 - I2C driver
 - Integrating Buzzer alarm/LED
 
