@@ -1,14 +1,14 @@
 # Project Overview
 
-The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance, parking assistance using an ultrasonic sensor.
+The project aims to simulate a comprehensive driving assistance system designed to enhance safety and convenience on the road. It integrates functionalities for lane-keeping assistance and parking assistance using an ultrasonic sensor.
 
 The system comprises two primary components:
 - Server (Data Capture and Processing)
 - Client (Notification and Data Handling)
 
-The server component is designed to capture image frames from a V4L2 (Video for Linux 2) image capture device and transmit them over a TCP/IP network using socket communication. 
+The server component is designed to capture image frames from a V4L2 (Video for Linux 2) image capture device and transmit them over a TCP/IP network using socket communication.
 
-On the client side, received data packets are processed to extract lane information and monitor lane markers using opencv. Depending on the detected scenario, such as lane departure from server during forward movement and obstacle proximity from ultrasonic sensor configured during reverse movement in the client side, the client triggers alerts using indicators like buzzer to prompt the driver to take immediate action. Backward or forward movement can be detected based on the input from CLI in the client side.
+On the client side, received data packets are processed to extract lane information and monitor lane markers using Opencv. Depending on the detected scenario, such as lane departure from server during forward movement and obstacle proximity from ultrasonic sensor configured during reverse movement in the client side, the client triggers alerts using indicators like buzzer to prompt the driver to take immediate action. Backward or forward movement can be detected based on the input from CLI in the client side.
 
 Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety in both the forward and the backward direction.
 
@@ -37,14 +37,14 @@ The project will leverage the Buildroot build system for its development.
 
 **Hardware Platform:**  
 
-The project involves utilizing two Raspberry Pi boards for distinct purposes.
+The project involves utilizing two Raspberry Pi 3b+ boards for distinct purposes.
 
 **Hardware Components:**
 - Camera: Logitech C270
 - Ultrasonic Sensor: RCWL 1601
 - Buzzer
 
-The Server side Raspberry Pi , equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, client side Raspberry Pi it interfaces with the RCWL 1601 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities in reverse direction. Client side Raspberry Pi also integrates buzzer for client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices in both forward and backward directions.
+The Server side Raspberry Pi , equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, client side Raspberry Pi interfaces with the RCWL 1601 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities in reverse direction. Client side Raspberry Pi also integrates buzzer for client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices in both forward and backward directions.
 
 
 ## Open Source Projects Used
@@ -79,8 +79,8 @@ N/A
 TBD: Modify the content below:
 
 - Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-JayashCUB
-- Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-aneesh1298
-- V4L2 code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-charan1811
+- Final Application code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-charan1811
+- Socket development code will be hosted in a repository at https://github.com/cu-ecen-aeld/final-project-aneesh1298
 
 # Group Overview
 
@@ -90,17 +90,17 @@ The project is done in a group of 3:
 - Sai Charan Mandadi  
   - Email: sama7963@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: V4L2 camera driver
+  - Tasks: V4L2 camera driver, OpenCV algorithm and over all Application layer logic development
 
 - Aneesh Gurram  
   - Email: angu1298@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: Sockets
+  - Tasks: Socket communication using TCP/IP for client and server
 
 - Jayash Arun Raulkar  
   - Email: jara6793@colorado.edu  
   - Role: Embedded Firmware Engineer  
-  - Tasks: Buildroot
+  - Tasks: Buildroot, I2C (Ultrasonic) and Buzzer interfaces.
 
 ## Schedule Page
 
