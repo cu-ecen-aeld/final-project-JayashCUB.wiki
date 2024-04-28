@@ -27,7 +27,7 @@ By achieving these goals, we aim to create a driving assistance system that enha
 
 ## Block Diagram
 
-![Block Diagram](https://github.com/cu-ecen-aeld/final-project-JayashCUB/blob/master/imgs/AESD_final_proj_block_diagram_image.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-JayashCUB/blob/master/imgs/AESD_block_diagram.png)
 
 ## Target Build System
 
@@ -37,7 +37,7 @@ The project will leverage the Buildroot build system for its development.
 
 **Hardware Platform:**  
 
-The project involves utilizing two Raspberry Pi boards for distinct purposes. The Raspberry Pi 3b+ serves as the server, while the Raspberry Pi 4 functions as the client. Leveraging its support for buildroot and socket programming, the Raspberry Pi 4 facilitates seamless communication and interface with hardware peripherals.
+The project involves utilizing two Raspberry Pi boards for distinct purposes.
 
 **Hardware Components:**
 - Camera: Logitech C270
