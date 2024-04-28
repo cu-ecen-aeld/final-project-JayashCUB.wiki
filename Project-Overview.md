@@ -42,9 +42,9 @@ The project involves utilizing two Raspberry Pi boards for distinct purposes.
 **Hardware Components:**
 - Camera: Logitech C270
 - Ultrasonic Sensor: RCWL 1601
-- LED/Buzzer
+- Buzzer
 
-The Server side Raspberry Pi , equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, client side Raspberry Pi it interfaces with the RCWL 1601 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities in reverse direction.
+The Server side Raspberry Pi , equipped with camera interface slots, enables integration with the Logitech C270 camera for image capture and processing. Additionally, client side Raspberry Pi it interfaces with the RCWL 1601 ultrasonic sensor to facilitate proximity detection and parking assistance functionalities in reverse direction. Client side Raspberry Pi also integrates buzzer for client-side notification mechanisms to alert drivers of potential hazards or deviations from safe driving practices in both forward and backward directions.
 
 
 ## Open Source Projects Used
@@ -69,7 +69,7 @@ This section will be updated as we start making progress in the project.
 - Camera drivers
 - Image processing
 - I2C driver
-- Integrating Buzzer alarm/LED
+- Integrating Buzzer alarm
 
 ## Shared Material
 N/A
