@@ -21,10 +21,10 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 
 
 ## Video Outline
-The demo video could be found in this link[TBD]).
-The video demonstrates frame capturing using V4L2.
-Opencv algorithm for lane detection
-Application development of the client.
+* The demo video could be found in this link[TBD]).
+* The video demonstrates frame capturing using V4L2.
+* Opencv algorithm for lane detection
+* Application development of the client.
 
 ## Challenges
 * Initially, we attempted to send the image file over the socket without specifying the size of the file, instead using a constant value. This led to improper data reading at the client side. Realizing the importance of transmitting the file size beforehand, we adjusted our approach. Additionally, we introduced a delay on the client side to read frames periodically.
