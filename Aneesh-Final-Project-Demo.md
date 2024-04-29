@@ -19,7 +19,11 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 * Developed an I2C interface based algorithm to initiate communication between Ultrasonic sensor(RCWL1601) and the client raspberry pi.
 
 ## Video Outline
-TODO.
+The demo video could be found in this [link](https://drive.google.com/file/d/1fn-kQZlTJ7xBYQu4jh64q6KUSFZE4zt9/view?usp=sharing).
+
+- The demo video demonstrates:
+  - Socket implementation to communicate between server and the client raspberry pi.
+  - OpenCV library displaying the image frames on the client side.
 
 ## Challenges
 * Using UDP communication initially images are properly sent from one linux to other linux machine, But with the increase in count of images client side images got corrupted due to lack of ACK implementation and the best effort algorithm which UDP follows.
