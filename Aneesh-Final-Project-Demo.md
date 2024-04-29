@@ -14,7 +14,7 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 
 ## Contribution
 * Implemented server, client based Socket based communication to transfer image frames with reliability .
-* Demonstarted reliability of image transfer using TCP/IP implementation over UDP implementation which usually works with low overhead.
+* Demonstrated reliability of image transfer using TCP/IP implementation over UDP implementation which usually works with low overhead.
 * Implemented multi-threading on the server side for simultaneous capture of frames and transferring them.
 * Developed an I2C interface based algorithm to initiate communication between Ultrasonic sensor(RCWL1601) and the client raspberry pi.
 
