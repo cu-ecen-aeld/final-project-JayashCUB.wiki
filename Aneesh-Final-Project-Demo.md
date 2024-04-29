@@ -13,9 +13,21 @@ On the client side, received data packets are processed to extract lane informat
 Overall, this integrated system aims to provide real-time assistance to drivers, improve road safety in both the forward and the backward direction.
 
 ## Contribution
+* Implemented server, client based Socket based communication to transfer image frames with reliability .
+* Demonstarted reliability of image transfer using TCP/IP implementation over UDP implementation which usually works with low overhead.
+* Implemented multi-threading on the server side for simultaneous capture of frames and transferring them.
+* Developed an I2C interface based algorithm to initiate communication between Ultrasonic sensor(RCWL1601) and the client raspberry pi.
 
 ## Video Outline
+TODO.
 
 ## Challenges
+* Using UDP communication initially images are properly sent from one linux to other linux machine, But with the increase in count of images client side images got corrupted due to lack of ACK implementation and the best effort algorithm which UDP follows.
+* Initially, with a low buffer size of 1024 bytes usage to transfer the image caused a huge delay for a single frame transfer. 
+* Encountered issue of connection refused and connection timeout while trying to communicate between client and server. While trying to initiate a communication between server and client using campus WIFI these blockers are happening may be due to firewall settings/ dynamic ip.
+* Faced issue of one way communication happening during certain period of time i.e. wasn't able to communicate with A(server) from B(client) if I changed and configured A,B in reverse way i.e. A as client and B as Server. 
 
 ## Lessons Learnt
+* Better understanding of using UDP, TCP based socket testing. Also learned to use specific one of both based on the specifications needed for a particular application.
+* Also understood differences between using different system calls like sendto, send, write for socket communication.
+* Got some thorough knowledge on threads, mutex implementation for efficient transfer of frames simultaneously.
