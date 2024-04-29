@@ -24,6 +24,16 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 TODO.
 
 ## Challenges
-* 
+* Initially, we attempted to send the image file over the socket without specifying the size of the file, instead using a constant value. This led to improper data reading at the client side. Realizing the importance of transmitting the file size beforehand, we adjusted our approach. Additionally, we introduced a delay on the client side to read frames periodically.
+* Initially the client application was ran on a single thread which had to do file receiving, image processing and sensor data processing. This incorporated delay in updating the frames on the display screen.
+* The client hardware capabilities limited the frame processing rate, although i have tried running the file receiving logic and sensor monitoring in two separate threads, assigned each thread to a different core, which did not improve the performance.
 
 ## Lessons Learnt
+* V4L2 architecture implementation for continuous frame capturing.
+* Implementation of Opencv algorithm to detect lanes.
+* Providing multi threading capabilities and synchronization for real time applications (client and server applications).
+
+## References
+* OpenCV installation on Raspberry PI (https://qengineering.eu/install-opencv-4.5-on-raspberry-pi-4.html)
+* OpenCV installation on buildroot image (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot)
+* Raspberry pi system monitoring for thread utilization (https://medium.com/runlet/monitoring-processes-on-raspberry-pi-remotely-with-runlet-and-htop-3a0dafb53c81)
