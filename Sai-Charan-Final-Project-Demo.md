@@ -34,6 +34,5 @@ TODO.
 * Providing multi threading capabilities and synchronization for real time applications (client and server applications).
 
 ## References
-* OpenCV installation on Raspberry PI (https://qengineering.eu/install-opencv-4.5-on-raspberry-pi-4.html)
-* OpenCV installation on buildroot image (https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot)
+* V4L2 reference (https://www.kernel.org/doc/html/v4.9/media/kapi/v4l2-intro.html)
 * Raspberry pi system monitoring for thread utilization (https://medium.com/runlet/monitoring-processes-on-raspberry-pi-remotely-with-runlet-and-htop-3a0dafb53c81)
