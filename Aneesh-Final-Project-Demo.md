@@ -24,6 +24,7 @@ The demo video could be found in this [link](https://drive.google.com/file/d/1fn
 - The demo video demonstrates:
   - Socket implementation to communicate between server and the client raspberry pi.
   - OpenCV library displaying the image frames on the client side.
+  - Application showing work with GPIO for LED with I2C Ultrasonic sensor configured.
 
 ## Challenges
 * Using UDP communication initially images are properly sent from one linux to other linux machine, But with the increase in count of images client side images got corrupted due to lack of ACK implementation and the best effort algorithm which UDP follows.
