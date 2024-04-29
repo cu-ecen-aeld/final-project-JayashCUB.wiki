@@ -20,13 +20,12 @@ On the client side, received data packets are processed to extract lane informat
 - Developed the I2C application for Ultrasonic Distance Sensor with I2C Interface - RCWL-1601 for client-side Raspberry Pi 3B+ having Raspbian image.
 
 # Video Outline
-The demo video could be found in this [link](demo_video_link). ---- to be added
+The demo video could be found in this [link](https://drive.google.com/file/d/1_HL1qItzyq4-ni95M3a5pdbGRN65v0U7/view?usp=sharing).
 
 - The demo video demonstrates:
   - WiFi capability and SSH login into the Buildroot image.
   - I2C module and OpenCV library.
   - Application showing work with GPIO for LED, buzzer, and push button along with I2C Ultrasonic sensor.
-  - Complete final integrated application.
 
 # Challenges
 - Issue with WiFi not getting connected: Followed the troubleshooting page and restarted the S40network init script.
