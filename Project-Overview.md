@@ -72,7 +72,7 @@ This section will be updated as we start making progress in the project.
 - Integrating Buzzer alarm
 
 ## Shared Material
-N/A
+Leveraging insights, materials and my own code base from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : [REFERENCE/CREDITS](https://sites.google.com/colorado.edu/ecen5623-summer)
 
 ## Source Code Organization
  
