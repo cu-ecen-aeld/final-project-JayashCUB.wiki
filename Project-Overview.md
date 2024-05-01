@@ -107,7 +107,7 @@ The project is done in a group of 3:
 Project Schedule [Link](https://github.com/users/JayashCUB/projects/1/views/1)
 
 ## Student Video Demos
-* Sai Charan Mandadi Final Project Video [https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Sai-Charan-Final-Project-Video]
-* Jayash Arun Raulkar Final Project Video [https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Jayash-Arun-Raulkar's-Final-Project-Demo-Video]
-* Aneesh Gurram Final Project Video [https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Aneesh-Final-Project-Demo]
+* Sai Charan Mandadi Final Project Video [Link](https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Sai-Charan-Final-Project-Video)
+* Jayash Arun Raulkar Final Project Video [Link](https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Jayash-Arun-Raulkar's-Final-Project-Demo-Video)
+* Aneesh Gurram Final Project Video [Link](https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Aneesh-Final-Project-Demo)
 
