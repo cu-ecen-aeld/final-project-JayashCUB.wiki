@@ -21,7 +21,7 @@ Overall, this integrated system aims to provide real-time assistance to drivers,
 
 
 ## Video Outline
-* The demo video could be found in this link[TBD]).
+* The demo video could be found in this link[[TBD](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/sama7963_colorado_edu/EZFc6jJ2I8lPj8ZPJ_qOYOwBRUQ3PfylJMPuQWZlM7tzIA?e=dqJeL4)]).
 * The video demonstrates frame capturing using V4L2.
 * Opencv algorithm for lane detection
 * Application development of the client.
